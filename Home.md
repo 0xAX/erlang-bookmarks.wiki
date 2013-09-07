@@ -1,1 +1,1 @@
-Welcome to the erlang-bookmarks wiki!
+[Erlang bookmarks](https://github.com/0xAX/erlang-bookmarks/wiki/Erlang-bookmarks)
