@@ -18,6 +18,7 @@
  * [10 Erlang one liners to impress your friends](http://d1ffuz0r.com/10-erlang-one-liners-to-impress-your-friends.html)
  * [Dabbling in Erlang - minimal introduction - Part I](http://agis.kontext.gr/2013/05/19/dabbling-in-erlang-hello-function.html)
  * [Dabbling in Erlang - minimal introduction - Part II](http://agis.kontext.gr/2013/10/12/dabbling-in-erlang-a-minimal-introduction.html)
+* [Key Features and Some Application Area](http://usb-bg.org/Bg/Annual_Informatics/2013/SUB-Informatics-2013-6-103-110.pdf)
 
 ## Books
 
