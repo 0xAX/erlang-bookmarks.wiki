@@ -8,7 +8,6 @@
  * [Erlang concepts](http://www.it.uu.se/edu/course/homepage/prognovis/st11/reading/erlang-concepts.pdf)
  * [A little Erlang Tutorial](http://wrongnotes.blogspot.com/2007/09/little-erlang.html)
  * [Erlang OTP for beginners – Part I](http://pingbacks.wordpress.com/2012/12/13/erlang-otp-for-beginners-part-i/)
- * [Thinking in Erlang](http://ru.scribd.com/doc/44221/Thinking-in-Erlang)
  * [Some Erlang Magic for Beginners](http://inaka.net/blog/2012/12/03/some-erlang-magic/)
  * [Running Erlang on Mac OS X](http://rudamoura.com/erlang-on-mac.html)
  * [Erlang Basics](http://alancastro.org/2010/04/26/erlang-basics.html)
